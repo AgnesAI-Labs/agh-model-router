@@ -1,0 +1,10 @@
+{
+  "managedBy": "agh-plugin-factory",
+  "packageName": "@ljwei-stak/agh-model-router",
+  "version": "0.87.2",
+  "canonicalId": "npm:@ljwei-stak/dsh-model-router@0.87.2",
+  "originRepo": "Alice-Marx/dsh-model-router",
+  "sourceDigest": "sha256:20df06fbb4fab352f2faf10c26c4539254b297f1aae68e779d22f3806291af0e",
+  "candidateDigest": "sha256:87ceea7beaf2debae406da2a1900458c4a061409f3d42ea3391c06a0386472b7",
+  "updatedAt": "2026-12-18T15:39:40.440Z"
+}

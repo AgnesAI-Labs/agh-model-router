@@ -1,0 +1,54 @@
+{
+  "name": "@ljwei-stak/agh-model-router",
+  "version": "0.87.2",
+  "description": "模型路由工作台的确定性规划内核：任务 DAG 上的候选路由指派求解与版本号排序，以纯本地工具面提供。",
+  "type": "module",
+  "license": "MIT",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0"
+  },
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "tools"
+        ],
+        "metadata": {
+          "displayName": "Model router planning core",
+          "summary": "Deterministic route assignment over a task DAG plus release-version ordering, as two local tools.",
+          "description": "Registers model_route_solve (exact enumeration for small spaces, boundary-state dominance with bounded lookahead frontier for larger spaces, explicit optimality scope) and route_version_compare (x.y.z[-pre] ordering and installed-copy staleness check).",
+          "locales": {
+            "zh-CN": {
+              "displayName": "模型路由规划内核",
+              "summary": "在任务 DAG 上做确定性候选路由指派，并提供版本号排序，共两个本地工具。",
+              "description": "注册 model_route_solve（小空间精确枚举，大空间用边界状态支配与有界前瞻前沿，并显式标注最优性范围）与 route_version_compare（x.y.z[-pre] 排序与已安装副本是否更旧的判定）。"
+            }
+          }
+        }
+      }
+    ],
+    "provides": [
+      "tool"
+    ],
+    "metadata": {
+      "displayName": "Model router planning core",
+      "summary": "Deterministic route assignment over a task DAG plus release-version ordering, as two local tools.",
+      "description": "Registers model_route_solve (exact enumeration for small spaces, boundary-state dominance with bounded lookahead frontier for larger spaces, explicit optimality scope) and route_version_compare (x.y.z[-pre] ordering and installed-copy staleness check).",
+      "locales": {
+        "zh-CN": {
+          "displayName": "模型路由规划内核",
+          "summary": "在任务 DAG 上做确定性候选路由指派，并提供版本号排序，共两个本地工具。",
+          "description": "注册 model_route_solve（小空间精确枚举，大空间用边界状态支配与有界前瞻前沿，并显式标注最优性范围）与 route_version_compare（x.y.z[-pre] 排序与已安装副本是否更旧的判定）。"
+        }
+      }
+    }
+  }
+}
